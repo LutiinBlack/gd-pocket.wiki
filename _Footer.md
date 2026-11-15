@@ -1,0 +1,1 @@
+Conçu, dirigé et testé par Lutiin Black, développé avec l'aide de Claude (IA) · Licence MIT · [Ouvrir GD Pocket](https://lutiinblack.github.io/gd-pocket/) · [Signaler un problème](https://github.com/LutiinBlack/gd-pocket/issues)
