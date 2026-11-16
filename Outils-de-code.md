@@ -12,6 +12,14 @@ Place le curseur sur un nom (fonction, variable, signal, constante, classe) et t
 - sinon sa déclaration dans le script ;
 - sinon dans les **autres scripts du dépôt** (si plusieurs scripts le déclarent, une liste te laisse choisir).
 
+## 📘 La doc de Godot dans 🎯
+Sur un nom de **Godot** (méthode, propriété, signal, constante, classe), 🎯 affiche sa fiche : description, paramètres, type de retour et valeur par défaut.
+- La classe est devinée : celle du script (`extends CharacterBody2D` → `velocity`, `move_and_slide()`), une variable typée (`var t := Timer.new()` → `t.start()`, `var g: Gradient`), une classe écrite en entier (`Vector2.ZERO`, `Input.is_action_pressed`), ou une fonction globale (`lerp`, `print`).
+- Les fiches viennent de la doc officielle de Godot (en anglais) ; **Doc en ligne (français) ↗** ouvre la page traduite.
+- Chaque fiche ouverte reste **sur l'appareil** : elle marche ensuite hors ligne.
+
+<img src="https://raw.githubusercontent.com/wiki/LutiinBlack/gd-pocket/images/doc-godot.jpg" alt="Fiche de la doc de Godot dans GD Pocket" width="260">
+
 ## Noms inconnus en orange
 Un nom utilisé comme variable mais **déclaré nulle part** (ni dans le script, ni dans tes autres scripts, ni parmi les noms Godot connus ou les autoloads) est souligné en vagues orange : c'est un **doute** (faute de frappe ?), pas une erreur. Désactivable dans **🎨 Affichage**.
 

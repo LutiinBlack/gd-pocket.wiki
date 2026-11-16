@@ -2,6 +2,8 @@
 
 | Version | Date | Nouveautés |
 |---|---|---|
+| v0.17.0 | 16/11/2026 | 📘 Doc de Godot dans 🎯, ⌨️ mes touches, onglets déplaçables, ⛶ plein écran, exemple neutre du filtre |
+| v0.16.3 | 15/11/2026 | Correctif iPad : plus de bande sombre à la place du clavier à l'ouverture d'un fichier |
 | v0.16.2 | 14/11/2026 | Formulaire « Nouveau dépôt » vide pour les nouveaux utilisateurs, avec des exemples |
 | v0.16.1 | 14/11/2026 | Touche « Sél » (les flèches agrandissent la sélection), choix des lignes pour « Mes modèles », 🎯 sur un mot-clé |
 | v0.16.0 | 14/11/2026 | Réglages en icônes sur téléphone, ⭐ mes modèles de code, 🎯 aller à la définition, noms inconnus en orange, logo « la poche » et écran d'accueil |

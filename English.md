@@ -16,7 +16,8 @@
 
 ## Main features
 - **Editor:** Godot 4 colors, autocompletion, live errors (red ●), changed lines (orange ●), outline ☰, search and replace, tabs.
-- **Key bar:** 🧩 code templates (25 built-in + ⭐ your own), 🎯 go to definition (also F12 / Ctrl + click), **Sel** (arrows extend the selection), arrows, handy GDScript characters. Double tap = a word, triple tap = a line.
+- **Key bar:** 🧩 code templates (25 built-in + ⭐ your own), 🎯 go to definition (also F12 / Ctrl + click) and 📘 Godot docs (description, parameters, type of any Godot name, kept offline), your own symbols (Settings › ⌨️ Keys), **Sel** (arrows extend the selection), arrows, handy GDScript characters. Double tap = a word, triple tap = a line.
+- **Tabs:** long press then drag to reorder; **⛶ full screen** hides the header.
 - **Unknown names** underlined in orange (a doubt, not an error); **project-wide search**.
 - **GitHub:** check before sending (diff, errors, commit message), several tabs in one commit, history 🕘, create / rename / move / delete (with Godot's `.uid`; `preload()` paths fixed), conflict detection.
 - **Offline:** prepare an offline copy, keep working, then **Sync** when Internet is back (↑ send mine / ↓ take GitHub's, conflicts flagged ⚠).
